@@ -1607,6 +1607,8 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[Virlo-AI/openshortform](https://github.com/Virlo-AI/openshortform)** - Audit short videos and research trends across social platforms
 - **[danfeistar/house-skills-kit](https://github.com/danfeistar/house-skills-kit)** - Role-based real estate workflows and calculators for Chinese teams
 
+- **[ticklayer/devlytica](https://github.com/ticklayer/devlytica)** - Query Devlytica.com's indie hacker AI & SaaS directory, 50 launch directories, 24 LLM API pricing models, 22 AI crawler specs, and 12×8 AI/SEO recipes via Remote MCP or `.md` parity mirrors
+
 </details>
 
 <details>
