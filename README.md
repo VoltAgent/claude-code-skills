@@ -1606,6 +1606,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[PopostAI/popost](https://github.com/PopostAI/popost/tree/main/skills/popost)** - Remake viral social videos and carousels with editable projects
 - **[Virlo-AI/openshortform](https://github.com/Virlo-AI/openshortform)** - Audit short videos and research trends across social platforms
 - **[danfeistar/house-skills-kit](https://github.com/danfeistar/house-skills-kit)** - Role-based real estate workflows and calculators for Chinese teams
+- **[algominds-ai/heyalgo-plugin](https://github.com/algominds-ai/heyalgo-plugin)** - Five B2B outbound, dated buying-signal research, campaign authoring, Master Inbox triage, and voice/SMS GTM skills backed by the hosted HeyAlgo MCP server
 
 </details>
 
