@@ -1606,6 +1606,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[PopostAI/popost](https://github.com/PopostAI/popost/tree/main/skills/popost)** - Remake viral social videos and carousels with editable projects
 - **[Virlo-AI/openshortform](https://github.com/Virlo-AI/openshortform)** - Audit short videos and research trends across social platforms
 - **[danfeistar/house-skills-kit](https://github.com/danfeistar/house-skills-kit)** - Role-based real estate workflows and calculators for Chinese teams
+- **[rhinorescuejason-cpu/ai-video-agent-skills](https://github.com/rhinorescuejason-cpu/ai-video-agent-skills)** - 38 MIT video editing skills for FFmpeg, Whisper and Shorts
 
 </details>
 
