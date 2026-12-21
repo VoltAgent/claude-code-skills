@@ -2102,6 +2102,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[auraflaa/yolf](https://github.com/auraflaa/yolf/tree/main/skills/yolf)** - Training-free adaptive small-object detection for high-resolution imagery
 - **[klingai-tech/skills](https://github.com/klingai-tech/skills)** - Official Kling AI skills for video, image, and audio generation
 - **[PlotPartyAI/screenplay-skills](https://github.com/PlotPartyAI/screenplay-skills)** - AI microdrama script writing and shot breakdown skills
+- **[gxlarson/splytters](https://github.com/gxlarson/splytters/tree/main/skills/splytters)** - Embedding-based adversarial, overlap, balanced, and curriculum data splits for Python
 
 </details>
 
