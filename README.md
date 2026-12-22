@@ -1936,6 +1936,8 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[Correr-Zhou/code2image-master](https://github.com/Correr-Zhou/code2image-master)** - Turn prompts into high-quality, editable artwork drawn with code
 - **[IvanRublev/qa-signoff](https://github.com/IvanRublev/qa-signoff)** - Playwright regression tests for heavy multi-role, multi-device web apps
 
+- **[imtiazrayhan/agentscamp-library](https://github.com/imtiazrayhan/agentscamp-library)** - 168 format-validated coding, security, database, and DevOps agent skills (plus 89 subagents and 88 slash commands) installable via `npx agentscamp`
+
 </details>
 
 <details>
