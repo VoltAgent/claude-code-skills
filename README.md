@@ -1619,6 +1619,8 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[Sequenzy/sequenzy-email-marketing](https://github.com/Sequenzy/skills/tree/main/skills/sequenzy-email-marketing)** - Manage Sequenzy campaigns, sequences, subscribers, and transactional email
 - **[openclips/skills](https://github.com/openclips/skills)** - Multi-model video ads, reels, and carousels with Brand Memory
 
+- **[oaze-aigc/wechat-official-account-ops](https://github.com/oaze-aigc/wechat-official-account-ops-skill)** - Host WeChat Official Accounts end-to-end, admin QR confirmation
+
 </details>
 
 <details>
