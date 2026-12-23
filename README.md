@@ -1711,6 +1711,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[JasperLin2333/yuanxing](https://github.com/JasperLin2333/yuanxing)** - Interactive AI prototyping workbench with flow canvas and PRD
 - **[AlphaMao1/AlphaMao_Skills](https://github.com/AlphaMao1/AlphaMao_Skills)** - Agent workflows for creator research, course planning, and prototyping
 - **[huytieu/COG-second-brain](https://github.com/huytieu/COG-second-brain)** - Self-evolving Obsidian second brain with 49 skills and verification
+- **[JimmyLv/bibigpt-skill](https://github.com/JimmyLv/bibigpt-skill)** - Summarize YouTube, Bilibili and podcasts with timestamped notes
 
 </details>
 
