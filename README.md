@@ -1935,6 +1935,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[komako-workshop/find-design-skills](https://github.com/komako-workshop/awesome-tested-design-skills/tree/main/skills/find-design-skills)** - Search and compare 800+ tested open-source design skills
 - **[Correr-Zhou/code2image-master](https://github.com/Correr-Zhou/code2image-master)** - Turn prompts into high-quality, editable artwork drawn with code
 - **[IvanRublev/qa-signoff](https://github.com/IvanRublev/qa-signoff)** - Playwright regression tests for heavy multi-role, multi-device web apps
+- **[runcrateai/runcrate](https://github.com/runcrateai/runcrate-mcp/tree/main/skills/runcrate)** - Rent and manage on-demand cloud GPUs via Runcrate
 
 </details>
 
