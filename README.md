@@ -1935,6 +1935,8 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[komako-workshop/find-design-skills](https://github.com/komako-workshop/awesome-tested-design-skills/tree/main/skills/find-design-skills)** - Search and compare 800+ tested open-source design skills
 - **[Correr-Zhou/code2image-master](https://github.com/Correr-Zhou/code2image-master)** - Turn prompts into high-quality, editable artwork drawn with code
 - **[IvanRublev/qa-signoff](https://github.com/IvanRublev/qa-signoff)** - Playwright regression tests for heavy multi-role, multi-device web apps
+- **[KrypteraGP/kryptera-preflight-guard](https://github.com/KrypteraGP/agent-skills/tree/main/skills/kryptera-preflight-guard)** - Deterministic pre-execution guardrail and 3x anti-loop breaker for AI agents with optional sub-2ms post-quantum receipts (`ML-DSA-65 + Ed25519`)
+- **[KrypteraGP/ethalys-payment-guard](https://github.com/KrypteraGP/agent-skills/tree/main/skills/ethalys-payment-guard)** - Deterministic pre-spend and outbound guardrail enforcing budget limits, `operation_id` idempotency, and optional post-quantum receipts
 
 </details>
 
