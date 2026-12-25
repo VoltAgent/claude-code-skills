@@ -1524,6 +1524,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 <summary><h3 style="display:inline">Marketing</h3></summary>
 
 - **[BrianRWagner/ai-marketing-claude-code-skills](https://github.com/BrianRWagner/ai-marketing-claude-code-skills)** - 17 marketing frameworks for cold outreach, homepage audit, social cards, and more
+- **[chenzhiwei951/awesome-cursor-claude-antigravity-rules](https://github.com/chenzhiwei951/awesome-cursor-claude-antigravity-rules)** - Production-tested AI coding agent rules & skills for Claude Code, Cursor, and Antigravity covering API security hardening, LLM FinOps cost guardrails, and programmatic SEO
 - **[AgriciDaniel/claude-seo](https://github.com/AgriciDaniel/claude-seo)** - Universal SEO skill for comprehensive website analysis and optimization
 - **[wshuyi/x-article-publisher-skill](https://github.com/wshuyi/x-article-publisher-skill)** - Publish articles to X/Twitter
 - **[CosmoBlk/email-marketing-bible](https://github.com/CosmoBlk/email-marketing-bible)** - 55K-word email marketing guide as an AI skill
