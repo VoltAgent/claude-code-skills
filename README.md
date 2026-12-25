@@ -2102,6 +2102,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[auraflaa/yolf](https://github.com/auraflaa/yolf/tree/main/skills/yolf)** - Training-free adaptive small-object detection for high-resolution imagery
 - **[klingai-tech/skills](https://github.com/klingai-tech/skills)** - Official Kling AI skills for video, image, and audio generation
 - **[PlotPartyAI/screenplay-skills](https://github.com/PlotPartyAI/screenplay-skills)** - AI microdrama script writing and shot breakdown skills
+- **[adityawirawan002/defi-agent-skills](https://github.com/adityawirawan002/defi-agent-skills)** - Non-custodial Polymarket CLOB V2, 59-chain swap/bridge, and Solana skills
 
 </details>
 
