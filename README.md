@@ -1080,6 +1080,7 @@ Observability skills from Datadog Labs for APM, logs, monitors, and LLM observab
 - **[datadog-labs/dd-logs](https://officialskills.sh/datadog-labs/skills/dd-logs)** - Search, filter, and archive Datadog logs through pup CLI
 - **[datadog-labs/dd-monitors](https://officialskills.sh/datadog-labs/skills/dd-monitors)** - Manage Datadog monitors through the pup CLI
 - **[datadog-labs/dd-pup](https://officialskills.sh/datadog-labs/skills/dd-pup)** - Rust-based CLI (pup) for talking to the Datadog API
+- **[lightsmite/telegram-gifts](https://github.com/lightsmite/giftchecker-mcp/tree/main/skills/telegram-gifts)** - Check Telegram collectible gift prices, rarity, floor history, listings
 
 </details>
 
