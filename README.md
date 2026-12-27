@@ -2104,6 +2104,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[auraflaa/yolf](https://github.com/auraflaa/yolf/tree/main/skills/yolf)** - Training-free adaptive small-object detection for high-resolution imagery
 - **[klingai-tech/skills](https://github.com/klingai-tech/skills)** - Official Kling AI skills for video, image, and audio generation
 - **[PlotPartyAI/screenplay-skills](https://github.com/PlotPartyAI/screenplay-skills)** - AI microdrama script writing and shot breakdown skills
+- **[qiukangxunc-max/cn-life-assistant](https://github.com/qiukangxunc-max/cn-life-assistant)** - Handle Chinese daily-life tasks: price protection, refunds, bills, travel.
 
 </details>
 
