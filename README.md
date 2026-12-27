@@ -1936,6 +1936,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[Correr-Zhou/code2image-master](https://github.com/Correr-Zhou/code2image-master)** - Turn prompts into high-quality, editable artwork drawn with code
 - **[IvanRublev/qa-signoff](https://github.com/IvanRublev/qa-signoff)** - Playwright regression tests for heavy multi-role, multi-device web apps
 
+- **[frankspin89/the-ui-index-mcp](https://github.com/frankspin89/the-ui-index-mcp)** - Web UI design context skill and free public MCP server backed by 17,684 live website screens across 3,409 sites: counted design briefs, screenshots, and WCAG contrast/range checks before shipping
 </details>
 
 <details>
