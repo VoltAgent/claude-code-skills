@@ -1712,6 +1712,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[AlphaMao1/AlphaMao_Skills](https://github.com/AlphaMao1/AlphaMao_Skills)** - Agent workflows for creator research, course planning, and prototyping
 - **[huytieu/COG-second-brain](https://github.com/huytieu/COG-second-brain)** - Self-evolving Obsidian second brain with 49 skills and verification
 - **[wondelai/skills](https://github.com/wondelai/skills)** - Wondel.ai Skills: product, marketing, design and code methods from books
+- **[saorsa-labs/x0x](https://github.com/saorsa-labs/x0x)** - Lets all your AIs talk to each other
 
 </details>
 
