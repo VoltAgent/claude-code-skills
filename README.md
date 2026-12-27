@@ -1080,7 +1080,6 @@ Observability skills from Datadog Labs for APM, logs, monitors, and LLM observab
 - **[datadog-labs/dd-logs](https://officialskills.sh/datadog-labs/skills/dd-logs)** - Search, filter, and archive Datadog logs through pup CLI
 - **[datadog-labs/dd-monitors](https://officialskills.sh/datadog-labs/skills/dd-monitors)** - Manage Datadog monitors through the pup CLI
 - **[datadog-labs/dd-pup](https://officialskills.sh/datadog-labs/skills/dd-pup)** - Rust-based CLI (pup) for talking to the Datadog API
-- **[lightsmite/telegram-gifts](https://github.com/lightsmite/giftchecker-mcp/tree/main/skills/telegram-gifts)** - Check Telegram collectible gift prices, rarity, floor history, listings
 
 </details>
 
@@ -2125,6 +2124,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[kiselas/motion-kit](https://github.com/kiselas/every-frame-is-code)** - Code-drawn films, explainers and vertical shorts rendered to MP4
 - **[Dsadd4/AgentFigureGallery](https://github.com/Dsadd4/AgentFigureGallery)** - Self-evolving visual taste memory for scientific plotting
 - **[KINGSTON-115/pid-tuning](https://github.com/KINGSTON-115/llm-pid-tuner/tree/dev/skills/pid-tuning)** - Analyze PID response logs and check proposed gain changes
+- **[lightsmite/telegram-gifts](https://github.com/lightsmite/giftchecker-mcp/tree/main/skills/telegram-gifts)** - Check Telegram collectible gift prices, rarity, floor history, listings
 
 </details>
 
