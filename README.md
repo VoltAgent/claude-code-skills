@@ -1717,6 +1717,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[JimmyLv/bibigpt-skill](https://github.com/JimmyLv/bibigpt-skill)** - Summarize YouTube, Bilibili and podcasts with timestamped notes
 - **[wondelai/skills](https://github.com/wondelai/skills)** - Wondel.ai Skills: product, marketing, design and code methods from books
 - **[saorsa-labs/x0x](https://github.com/saorsa-labs/x0x)** - Lets all your AIs talk to each other
+- **[Juanwar89/invoice2sheet-local](https://github.com/Juanwar89/invoice2sheet-local)** - Convert PDF bank statements and invoices to CSV/QBO locally
 
 </details>
 
