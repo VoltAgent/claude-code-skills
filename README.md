@@ -2124,6 +2124,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[kiselas/motion-kit](https://github.com/kiselas/every-frame-is-code)** - Code-drawn films, explainers and vertical shorts rendered to MP4
 - **[Dsadd4/AgentFigureGallery](https://github.com/Dsadd4/AgentFigureGallery)** - Self-evolving visual taste memory for scientific plotting
 - **[KINGSTON-115/pid-tuning](https://github.com/KINGSTON-115/llm-pid-tuner/tree/dev/skills/pid-tuning)** - Analyze PID response logs and check proposed gain changes
+- **[aw3703/edgar-xray](https://github.com/aw3703/edgar-xray/tree/main/skills/edgar-xray)** - Zero-dependency Python SEC EDGAR filing analyzer for US equity valuation, forensic accounting screens, and two-year 10-K/20-F footnote diffs
 
 </details>
 
