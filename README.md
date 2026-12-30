@@ -1618,6 +1618,8 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[ParthJadhav/app-store-screenshots](https://github.com/ParthJadhav/app-store-screenshots)** - Designs localized App Store and Google Play screenshot sets
 - **[Sequenzy/sequenzy-email-marketing](https://github.com/Sequenzy/skills/tree/main/skills/sequenzy-email-marketing)** - Manage Sequenzy campaigns, sequences, subscribers, and transactional email
 - **[openclips/skills](https://github.com/openclips/skills)** - Multi-model video ads, reels, and carousels with Brand Memory
+- **[iPythoning/b2b-sdr-agent-template](https://github.com/iPythoning/b2b-sdr-agent-template)** - Multi-channel B2B sales pipeline agent template with CRM workflows
+- **[iPythoning/b2b-sdr-hermes-skill](https://github.com/iPythoning/b2b-sdr-hermes-skill)** - Autonomous B2B export SDR skill for lead qualification and outreach
 
 </details>
 
