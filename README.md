@@ -2000,6 +2000,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[tinyfish-io/use-tinyfish](https://github.com/tinyfish-io/tinyfish-cookbook/tree/main/skills/use-tinyfish)** - Search the web, read pages, and automate websites
 - **[shifulegend/claude-ready](https://github.com/shifulegend/claude-ready/tree/main/skills/claude-ready)** - Audits a repo, then writes CLAUDE.md, rules, permissions, and hooks
 - **[memorax-ai/memorax-code](https://github.com/memorax-ai/memorax-code/tree/main/packages/ts/memorax-code-codex-adapter/skills/memorax-code)** - Save and recall project decisions across coding sessions.
+- **[victorjones2027/renderzy-video](https://github.com/victorjones2027/renderzy-mcp-server/tree/main/skills/renderzy-video)** - Pay-per-clip AI video and image generation (MiniMax H3, HappyWan 48kHz audio, Wan 3.0, Qwen Image, Seedream 5.5) with zero-key live pricing discovery and async job polling
 - **[398894496-arch/krouter](https://github.com/398894496-arch/KRouter/tree/main/skill/krouter)** - Local plain-Markdown agent memory that cites pages and refuses absence.
 - **[mem9-ai/drive9](https://github.com/mem9-ai/drive9/tree/main/skills/drive9)** - Persistent filesystem, FUSE mounts, and semantic search for agents
 - **[EverMind-AI/everos-memory](https://github.com/EverMind-AI/EverOS/tree/main/skills/everos-memory)** - Local-first Markdown persistent memory for AI agents via MCP
