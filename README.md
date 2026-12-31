@@ -1619,6 +1619,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[conorbronsdon/avoid-ai-writing](https://github.com/conorbronsdon/avoid-ai-writing)** - Audits and rewrites text to remove AI writing patterns
 - **[zhangxun-ai/hongyan](https://github.com/zhangxun-ai/hongyan-mcp/blob/main/SKILL.md)** - Compare public creator engagement through the optional Hongyan browser extension
 
+- **[1sadjlk/productshot-ai-mcp](https://github.com/1sadjlk/productshot-ai-mcp)** - Ecommerce product photography agent skills and remote MCP server (`https://productshotai.app/mcp`) with Product Lock (up to 14 reference images), 36 scene templates, and 15 aspect ratios.
 </details>
 
 <details>
