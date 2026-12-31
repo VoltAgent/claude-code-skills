@@ -2141,9 +2141,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[samvallad33/vestige-guardrails](https://github.com/samvallad33/vestige/tree/main/skills/vestige-guardrails)** - Blocks destructive shell commands and stores cross-session codebase memory.
 
 </details>
-
-
-
+- **[windycylind/samefont-ai-mcp](https://github.com/windycylind/samefont-ai-mcp/tree/main/skills/image-text-edit-planner)** - Plan compliant same-font image text edits, screenshot updates, and zero-upload local text redactions via [SameFont AI](https://samefontai.com) Remote MCP.
 
 ## 🔒 Security Notice
 
