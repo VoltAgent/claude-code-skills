@@ -1517,6 +1517,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 
 - **[qdrant/skills](https://github.com/qdrant/skills)** - Agent skills for Qdrant vector search, covering scaling, performance optimization, search quality, monitoring, deployment, model migration, version upgrades, and SDK usage across Python, TypeScript, Rust, Go, .NET, and Java
 - **[zilliztech/milvus-skill](https://github.com/zilliztech/milvus-skill)** - Manage Milvus collections, indexes, vector searches, and RAG workflows
+- **[xuejinwei97/tianji-ziwei-skill](https://github.com/xuejinwei97/tianji-ziwei-skill)** - Deterministic Zi Wei Dou Shu and 64-hexagram astrology skill
 
 </details>
 
