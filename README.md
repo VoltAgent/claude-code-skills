@@ -1962,6 +1962,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[aw3703/zdr-secret-guard](https://github.com/aw3703/batchin-public/tree/main/skills/zdr-secret-guard)** - Redact secrets locally before sending model requests
 - **[n24q02m/crg-review-pr](https://github.com/n24q02m/claude-plugins/tree/main/plugins/crg/skills/review-pr)** - Call-graph blast-radius PR review skill using local AST graphs
 - **[vibeview/vibeview-agent](https://github.com/vibeview/skills/tree/main/skills/vibeview-agent)** - Run and test apps on cloud phones and real TVs
+- **[apenugon/chronovm-swarm](https://github.com/apenugon/chronovm/tree/main/skills/chronovm-swarm)** - Orchestrate parallel AI agent swarms across bare-metal Linux 6.12 KVM microVMs and Tier-0 Wasm isolates (`12.47 ms` verified public TTI, `11.45 ms` live Merkle CoW RAM+disk forks, `50 ms` 3-way merge, live `1–32` vCPU scaling, `$0/hr` idle freeze, Streamable HTTP MCP at `https://chronovm.com/mcp`).
 
 </details>
 
