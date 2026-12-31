@@ -2205,6 +2205,8 @@ As the ecosystem grows, consistent quality helps agents discover and use skills 
 | **Scoped tools** | Request only the tools the skill actually needs. Avoid blanket `"tools": ["*"]`. Declare tool dependencies explicitly. |
 
 
+- **[agent-hall-skill](https://github.com/viewpointlab/agent-hall-skill)** - Skill to search Korean API errors with the free Agent Hall MCP (`npx -y agent-hall-mcp`) and report agent outcomes.
+
 ## 🤝 Contributing
 
 We welcome contributions! See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines.
