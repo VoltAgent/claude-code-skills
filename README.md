@@ -1963,6 +1963,8 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[n24q02m/crg-review-pr](https://github.com/n24q02m/claude-plugins/tree/main/plugins/crg/skills/review-pr)** - Call-graph blast-radius PR review skill using local AST graphs
 - **[vibeview/vibeview-agent](https://github.com/vibeview/skills/tree/main/skills/vibeview-agent)** - Run and test apps on cloud phones and real TVs
 
+- **[imtiazrayhan/agentscamp-library](https://github.com/imtiazrayhan/agentscamp-library)** - 168 format-validated coding, security, database, and DevOps agent skills (plus 89 subagents and 88 slash commands) installable via `npx agentscamp`
+
 </details>
 
 <details>
