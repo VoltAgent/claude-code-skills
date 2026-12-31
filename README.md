@@ -1618,6 +1618,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[HopLittleBunny/write-like-me](https://github.com/HopLittleBunny/write-like-me/tree/main/skills/write-like-me)** - Drafts posts and emails from an editable writing profile
 - **[conorbronsdon/avoid-ai-writing](https://github.com/conorbronsdon/avoid-ai-writing)** - Audits and rewrites text to remove AI writing patterns
 - **[zhangxun-ai/hongyan](https://github.com/zhangxun-ai/hongyan-mcp/blob/main/SKILL.md)** - Compare public creator engagement through the optional Hongyan browser extension
+- **[social-freak-ltd/socialfetch](https://github.com/social-freak-ltd/skills/tree/main/skills/socialfetch)** - Fetch public posts, profiles, comments and transcripts as JSON
 
 </details>
 
