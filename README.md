@@ -1969,6 +1969,11 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[lusor-ai/phone-cli](https://github.com/lusor-ai/phone-cli/tree/main/skills/phone)** - Control real iPhones (iOS 27+) and Androids via CLI
 - **[tony-sha/riglint](https://github.com/tony-sha/riglint/tree/main/skills/riglint)** - Audit agent rigs for context tax, collisions, and drift
 - **[runcrateai/runcrate](https://github.com/runcrateai/runcrate-mcp/tree/main/skills/runcrate)** - Rent and manage on-demand cloud GPUs via Runcrate
+- **[flagos-ai/model-migrate-flagos](https://github.com/flagos-ai/skills/tree/main/skills/model-migrate-flagos)** - Migrate models across heterogeneous AI chips
+- **[flagos-ai/kernelgen-flagos](https://github.com/flagos-ai/skills/tree/main/skills/kernelgen-flagos)** - Generate and optimize GPU and NPU kernels
+- **[flagos-ai/gpu-container-setup-flagos](https://github.com/flagos-ai/skills/tree/main/skills/gpu-container-setup-flagos)** - Set up verified containerized GPU NPU environments
+- **[flagos-ai/install-stack-flagos](https://github.com/flagos-ai/skills/tree/main/skills/install-stack-flagos)** - Install and verify the FlagOS software stack
+- **[flagos-ai/perf-test-flagos](https://github.com/flagos-ai/skills/tree/main/skills/perf-test-flagos)** - Benchmark inference performance across AI accelerators
 
 </details>
 
