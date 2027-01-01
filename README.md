@@ -1969,6 +1969,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[lusor-ai/phone-cli](https://github.com/lusor-ai/phone-cli/tree/main/skills/phone)** - Control real iPhones (iOS 27+) and Androids via CLI
 - **[tony-sha/riglint](https://github.com/tony-sha/riglint/tree/main/skills/riglint)** - Audit agent rigs for context tax, collisions, and drift
 - **[runcrateai/runcrate](https://github.com/runcrateai/runcrate-mcp/tree/main/skills/runcrate)** - Rent and manage on-demand cloud GPUs via Runcrate
+- **[LaertesAI/laertes-research](https://github.com/LaertesAI/laertes-search/tree/main/skills/laertes-research)** - Zero-API-key multi-source scientific paper, code registry, and standards research workflow powered by the local Rust `laertes-search` MCP server.
 
 </details>
 
