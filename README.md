@@ -1945,6 +1945,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[komako-workshop/find-design-skills](https://github.com/komako-workshop/awesome-tested-design-skills/tree/main/skills/find-design-skills)** - Search and compare 800+ tested open-source design skills
 - **[Correr-Zhou/code2image-master](https://github.com/Correr-Zhou/code2image-master)** - Turn prompts into high-quality, editable artwork drawn with code
 - **[IvanRublev/qa-signoff](https://github.com/IvanRublev/qa-signoff)** - Playwright regression tests for heavy multi-role, multi-device web apps
+- **[joyboy147/xplicode](https://github.com/joyboy147/xplicode-agentic-skill/tree/main/xplicode)** - Teaches programming through guided decisions while building projects with AI
 - **[Aboudjem/ui-ux-suite](https://github.com/Aboudjem/ui-ux-suite)** - Finds design bugs by file and line, with fixes
 - **[abhijeeth12/igotchu](https://github.com/abhijeeth12/igotchu)** - Evidence-gated security, SEO, and production-readiness audit skill
 - **[LumioGames/LumioAgentSpec](https://github.com/LumioGames/LumioAgentSpec)** - Spec-driven agent workflows with independent adversarial code review
