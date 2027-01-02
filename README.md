@@ -1722,6 +1722,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[Rabbithole-llc/claude-skills](https://github.com/Rabbithole-llc/claude-skills)** - Seven human-in-the-loop business operations skills for Claude and Claude Code
 - **[HopLittleBunny/career-centre](https://github.com/HopLittleBunny/career-centre/tree/main/plugins/claude-career-centre/skills/career-centre)** - Checks job requirements against CV evidence before tailoring applications
 - **[simonediroma/claude-ghost-writer](https://github.com/simonediroma/claude-ghost-writer)** - Write full books: onboarding, drafting, hostile critique, integration
+- **[blankym/inkbone](https://github.com/blankym/inkbone/tree/main/skills/inkbone)** - Zero-dependency Chinese fiction auditor, spoiler-safe ledger, and rewrite guard
 
 </details>
 
