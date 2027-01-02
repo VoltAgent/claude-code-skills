@@ -2155,6 +2155,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[birdeye-so/birdeye-data-ai](https://github.com/birdeye-so/birdeye-data-ai/tree/main/packages/birdeye-skills)** - Official Birdeye Data skills for token and wallet research
 - **[taza-ae/dubai-property-skills](https://github.com/taza-ae/dubai-property-skills)** - Cited Dubai real estate fees, mortgage, and rent calculators
 - **[mozhenzhen/mozhenzhen](https://github.com/mozhenzhen/mozhenzhen-skill/tree/main/skills/mozhenzhen)** - Verify AI API relays, compare model prices and free quotas
+- **[wyun100/lxmone-multimodal](https://github.com/wyun100/lxmone-mcp-server/tree/main/skills/lxmone-multimodal)** - Unified AI video, image, and speech generation via lxmone.xyz
 
 </details>
 
