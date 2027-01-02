@@ -2025,6 +2025,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[398894496-arch/krouter](https://github.com/398894496-arch/KRouter/tree/main/skill/krouter)** - Local plain-Markdown agent memory that cites pages and refuses absence.
 - **[mem9-ai/drive9](https://github.com/mem9-ai/drive9/tree/main/skills/drive9)** - Persistent filesystem, FUSE mounts, and semantic search for agents
 - **[EverMind-AI/everos-memory](https://github.com/EverMind-AI/EverOS/tree/main/skills/everos-memory)** - Local-first Markdown persistent memory for AI agents via MCP
+- **[zh683/thinkshift](https://github.com/zh683/thinkshift/tree/main/.agents/skills/thinkshift)** - Adaptive reasoning-effort routing and context-isolated review across native subagents
 
 </details>
 
